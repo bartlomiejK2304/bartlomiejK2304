@@ -34,10 +34,10 @@
 
 ## Goals for 2026
 
-- Get my first job as a Junior Data Analyst or Python Developer
 - Improve my Python skills
 - Build more practical projects
 - Develop my knowledge of programming and data analysis
+- Use AI to think better, not to think less
 
 ---
 
