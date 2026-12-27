@@ -22,8 +22,6 @@
   <img src="https://skillicons.dev/icons?i=python,git,github,java" />
 </p>
 
-**Programming language:** Python
-
 ---
 
 ## Projects
