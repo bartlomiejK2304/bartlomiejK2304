@@ -1,69 +1,49 @@
-<h1 align="center">Hi 👋, I'm Bartłomiej</h1>
-
-
-
-<p align="center"> 
-  <img src="https://komarev.com/ghpvc/?username=bartlomiejk2304&label=Profile%20views&color=0e75b6&style=flat" /> 
-</p>
-
-<hr>
-
-<h2>🧠 About Me</h2>
-<ul>
-  <li>🎓 Computer Science & Econometrics student at <b>AGH University of Krakow</b> (2nd year)</li>
-  <li>📊 Passionate about working with data and extracting insights</li>
-  <li>🤖 Interested in AI and machine learning (currently exploring the basics)</li>
-  <li>🚀 Currently building projects and developing practical skills</li>
-</ul>
-
-<hr>
-
-<h2>🌱 Currently Learning</h2>
-<ul>
-  <li>🗄️ SQL and working with relational databases</li>
-  <li>📚 Fundamentals of data analysis</li>
-  <li>⚙️ Programming in <b>Python</b> and <b>C#</b></li>
-  <li>🌐 Frontend fundamentals (HTML, CSS, JavaScript, jQuery)</li>
-</ul>
-
-<hr>
-
-<h2>💼 Projects</h2>
-<ul>
-<li>💻 Simple C# projects (basic applications and programming practice)</li>
-<li>📊 Exploratory Data Analysis (EDA) projects using Pandas </li>
-<li>📈 Working with CSV datasets and building data insights</li>
-</ul>
-<hr>
-<h2>🛠️ Tech Stack</h2>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,cs,dotnet,git,github" />
-</p>
+# Hi, I'm Bartłomiej
 
 <p align="center">
-  <b>Tech Stack:</b> Python, Pandas, SQL, C# (.NET basics)
+  <img src="https://komarev.com/ghpvc/?username=bartlomiejk2304&label=Profile%20views&color=0e75b6&style=flat" />
 </p>
 
-<hr>
+---
 
-<h2>📈 What I'm Working On</h2>
-<ul>
-  <li>📊 Data cleaning and preprocessing for analysis</li>
-  <li>🧠 Exploring datasets and understanding data patterns</li>
-  <li>📚 Improving analytical and problem-solving skills</li>
-</ul>
+## About Me
 
-<hr>
+- Computer Science & Econometrics student at **AGH University of Krakow**
+- Interested in programming and data analysis
+- Working with Python
+- Constantly improving my programming skills
+- Learning through personal projects and practical experience
 
-<h2>🧩 Goals for 2026</h2>
-<ul>
-  <li>🚀 Get my first job as a Junior Data Analyst or .NET Developer</li>
-  <li>🤖 Start learning machine learning in practice</li>
-</ul>
-<hr>
+---
 
-<h2>📫 Contact</h2>
+## Tech Stack
+
 <p align="center">
-  📧 klajnbartlomiej@gmail.com <br>
-  💼 LinkedIn: https://www.linkedin.com/in/bart%C5%82omiej-klajn-7840a534a/
+  <img src="https://skillicons.dev/icons?i=python,git,github" />
 </p>
+
+**Programming language:** Python
+
+---
+
+## Projects
+
+- Python projects and programming exercises
+- Personal projects focused on practical programming
+- Exploring different programming concepts
+
+---
+
+## Goals for 2026
+
+- Get my first job as a Junior Data Analyst or Python Developer
+- Improve my Python skills
+- Build more practical projects
+- Develop my knowledge of programming and data analysis
+
+---
+
+## Contact
+
+- Email: klajnbartlomiej@gmail.com
+- LinkedIn: https://www.linkedin.com/in/bart%C5%82omiej-klajn-7840a534a/
