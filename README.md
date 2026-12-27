@@ -19,7 +19,7 @@
 ## Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,git,github" />
+  <img src="https://skillicons.dev/icons?i=python,git,github,java,.NET" />
 </p>
 
 **Programming language:** Python
